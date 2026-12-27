@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff0f5">
+  <title>LunaCare | Your Cycle, Your Care</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#">
+      <span class="brand-icon">🌙</span>
+      <span><strong>LunaCare</strong><small>Your Cycle, Your Care</small></span>
+    </a>
+    <span class="header-tag">مساحتك للعناية بنفسك 💗</span>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="eyebrow">WELCOME TO LUNACARE</span>
+      <h1>اهتمي بنفسك، <span>وافهمي دورتك</span> 🌸</h1>
+      <p>مساحة آمنة وبسيطة تساعدك تتابعي دورتك الشهرية وتتعرفي على جسمك واحتياجاته.</p>
+      <a class="hero-link" href="#calculator">ابدئي المتابعة <span>↓</span></a>
+    </section>
+
+    <section class="cycle-card">
+      <div class="cycle-heading">
+        <div>
+          <span class="mini-label">متابعة دورتك</span>
+          <h2>دورتك الشهرية 💕</h2>
+        </div>
+        <span class="moon-art">🌙</span>
+      </div>
+      <div class="cycle-info">
+        <div><span>الأيام المتبقية تقريباً</span><strong id="daysLeft">—</strong></div>
+        <div><span>موعد الدورة القادمة</span><strong id="nextPeriod">أدخلي بياناتك</strong></div>
+      </div>
+      <p class="small-note" id="cycleMessage">احسبي دورتك باش تبدا المتابعة.</p>
+    </section>
+
+    <section class="stats-grid">
+      <article class="stat-card"><span>🌷</span><small>طول الدورة</small><strong id="cycleLength">—</strong><small>يوم</small></article>
+      <article class="stat-card"><span>🩷</span><small>مدة الحيض</small><strong id="periodLength">—</strong><small>أيام</small></article>
+      <article class="stat-card"><span>✨</span><small>الإباضة المتوقعة</small><strong id="ovulation">—</strong><small>تقديري</small></article>
+    </section>
+
+    <section class="section-card" id="calculator">
+      <div class="section-title"><span>🗓️</span><div><h2>حاسبة الدورة</h2><p>دخلي المعلومات باش نحسبو ليك التواريخ التقريبية.</p></div></div>
+      <form id="cycleForm">
+        <label for="lastPeriod">أول يوم من آخر دورة شهرية</label>
+        <input type="date" id="lastPeriod" required>
+        <div class="form-grid">
+          <div><label for="cycleInput">طول الدورة المعتاد</label><input type="number" id="cycleInput" min="21" max="45" value="28" required><small>من بداية دورة لبداية اللي بعدها</small></div>
+          <div><label for="periodInput">مدة الحيض</label><input type="number" id="periodInput" min="1" max="10" value="5" required><small>عدد أيام نزول الدم</small></div>
+        </div>
+        <button class="primary-btn" type="submit">احسبي دورتي 💗</button>
+      </form>
+      <div class="result" id="result" aria-live="polite">النتائج ديالك غادي تبان هنا بعد الحساب.</div>
+      <p class="privacy-note">🔒 معلوماتك كتتحفظ غير فهاد المتصفح على جهازك.</p>
+    </section>
+
+    <section class="section-card">
+      <div class="section-title"><span>🌈</span><div><h2>مراحل الدورة الشهرية</h2><p>كل مرحلة عندها تغييرات واحتياجات مختلفة.</p></div></div>
+      <div class="phase-grid">
+        <article class="phase phase-one"><span>🩸</span><h3>مرحلة الحيض</h3><p>الجسم كيتخلص من بطانة الرحم، وقد تحسي بالتعب أو التقلصات.</p></article>
+        <article class="phase phase-two"><span>🌱</span><h3>المرحلة الجُريبية</h3><p>الجسم كيستعد لإطلاق بويضة جديدة، وقد ترجع الطاقة تدريجياً.</p></article>
+        <article class="phase phase-three"><span>🌼</span><h3>الإباضة</h3><p>كتطلق المبايض بويضة، والتوقيت كيختلف من امرأة لأخرى.</p></article>
+        <article class="phase phase-four"><span>🌙</span><h3>المرحلة الأصفرية</h3><p>قد تظهر أعراض ما قبل الحيض بحال الانتفاخ وتغير المزاج.</p></article>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <div class="section-title"><span>📚</span><div><h2>دليلك للعناية بنفسك</h2><p>اختاري الموضوع اللي بغيتي تعرفي عليه أكثر.</p></div></div>
+      <div class="guide-grid">
+        <button class="guide-item" type="button" data-guide="food"><span>🥑</span><strong>التغذية الصحية</strong><small>شنو ناكلو؟</small><b>←</b></button>
+        <button class="guide-item" type="button" data-guide="sport"><span>🧘‍♀️</span><strong>الراحة والرياضة</strong><small>حركة وراحة بتوازن</small><b>←</b></button>
+        <button class="guide-item" type="button" data-guide="hygiene"><span>🫧</span><strong>النظافة الشخصية</strong><small>عناية يومية لطيفة</small><b>←</b></button>
+        <button class="guide-item" type="button" data-guide="symptoms"><span>💗</span><strong>المزاج والأعراض</strong><small>فهمي التغييرات</small><b>←</b></button>
+        <button class="guide-item" type="button" data-guide="dos"><span>🌸</span><strong>شنو ندير ونتجنب؟</strong><small>نصائح مفيدة</small><b>←</b></button>
+        <button class="guide-item" type="button" data-guide="doctor"><span>🩺</span><strong>متى نزور الطبيبة؟</strong><small>علامات خاص الانتباه ليها</small><b>←</b></button>
+      </div>
+    </section>
+
+    <section class="tip-banner">
+      <span>💌</span><div><h3>رسالة صغيرة ليك</h3><p>جسمك ماشي آلة، وكل شهر ممكن يكون مختلف. كوني حنينة مع راسك وخدي الوقت اللي محتاجاه.</p></div>
+    </section>
+
+    <section class="disclaimer">
+      <strong>تنبيه صحي مهم</strong>
+      <p>الحسابات والتواريخ المعروضة تقريبية وما كتضمنش موعد الإباضة أو الخصوبة، وما خاصهاش تستعمل كوسيلة لمنع الحمل. إلا كانت عندك أعراض مقلقة أو تغييرات غير معتادة، استاشري مختصة صحية.</p>
+    </section>
+  </main>
+
+  <div class="guide-overlay" id="guideOverlay" aria-hidden="true">
+    <article class="guide-page" role="dialog" aria-modal="true" aria-labelledby="articleTitle">
+      <button class="close-guide" id="closeGuide" type="button" aria-label="إغلاق">×</button>
+      <div class="article-icon" id="articleIcon">🌸</div>
+      <span class="article-kicker">LUNACARE GUIDE</span>
+      <h2 id="articleTitle">العنوان</h2>
+      <p class="article-intro" id="articleIntro"></p>
+      <div class="article-content" id="articleContent"></div>
+      <button class="back-guide" id="backGuide" type="button">رجوع للدليل ←</button>
+    </article>
+  </div>
+
+  <footer><strong>LunaCare 🌙</strong><p>Your Cycle, Your Care</p><small>صُمم بحب، لأن راحتك مهمة 💗</small></footer>
+  <script src="script.js"></script>
+  <script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js")
+      .then(() => console.log("LunaCare App Ready 🌙"))
+      .catch(error => console.error("Service Worker Error:", error));
+  });
+}
+</script>
+</body>
+</html>
